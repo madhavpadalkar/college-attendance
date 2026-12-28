@@ -1,0 +1,19 @@
+{
+  "name": "Attendly — College Attendance Management System",
+  "short_name": "Attendly",
+  "description": "Track college theory & practical attendance, manage timetables, get 5-minute pre-class alerts, and predict your 75% target.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "productivity", "utilities"]
+}
